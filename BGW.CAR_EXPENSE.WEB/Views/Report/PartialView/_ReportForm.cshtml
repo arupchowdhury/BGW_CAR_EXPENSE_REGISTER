@@ -1,0 +1,98 @@
+﻿@model BGW.CAREXPENSE.MODEL.Reports.ReportsMenuModel
+<script src="~/assets/project-container-js/Report-js/Report-crud-js/Report-parm-list.js"></script>
+
+@Html.HiddenFor(m => m.ReportID)
+<div class="col-md-12 col-sm-12 col-xs-12">
+    <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ModuleID)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            @Html.DropDownListFor(m => m.ModuleID, (List<SelectListItem>)ViewBag.cboModule, new { @class = "form-control width-100 chosen-select", required = "required" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ParentID)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">                           
+                            @Html.DropDownListFor(m => m.ParentID, (List<SelectListItem>)ViewBag.cboParent, new { @class = "form-control width-100 chosen-select", required = "required" })
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>       
+    </div>
+
+    <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.MenuName)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            @Html.TextBoxFor(m => m.MenuName, new { @class = "form-control width-100", @required = "required" })
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DisplayName)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            @Html.TextBoxFor(m => m.DisplayName, new { @class = "form-control width-100", @required = "required" })
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="col-md-12 col-sm-12 col-xs-12">
+    <div class="col-md-12 col-sm-12 col-xs-12">
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ReportPath)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            @Html.TextBoxFor(m => m.ReportPath, new { @class = "form-control width-100"})
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="col-md-12 col-sm-12 col-xs-12">
+    <div class="col-md-12 col-sm-12 col-xs-12">
+        <div class="col-md-12 col-sm-12 col-xs-12">
+            <table id="JQGrid_1"></table>
+            <div id="pagger_1"></div>
+        </div>
+        
+    </div>
+</div>

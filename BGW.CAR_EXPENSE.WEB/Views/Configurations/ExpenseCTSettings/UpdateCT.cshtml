@@ -1,0 +1,22 @@
+﻿@{
+    ViewBag.Title = "";
+}
+<script src="~/assets/project-container-js/Configs-js/Expense-category/UpdateExCT.js"></script>
+
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row">
+        @Html.Partial("~/Views/Configurations/PartialView/_ExpenseCT.cshtml")
+    </div>
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("ExCategory", "ExpenseCTSettings")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-pencil-square-o" aria-hidden="true"></i>
+            Update
+        </button>
+
+    </div>
+}

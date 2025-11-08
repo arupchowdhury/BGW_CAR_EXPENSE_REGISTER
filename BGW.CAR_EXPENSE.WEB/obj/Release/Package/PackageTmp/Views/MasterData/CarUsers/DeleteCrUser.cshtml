@@ -1,0 +1,74 @@
+﻿@model BGW.CAREXPENSE.MODEL.MasterData.CarUsersModel
+@{
+    ViewBag.Title = "DeleteCrUser";
+}
+<script src="~/assets/project-container-js/MasterData-js/Car-user/Delete-car-user.js"></script>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12">
+            <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.UserCode)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            <div class="input-group">
+                                @Html.HiddenFor(m => m.UserCode)
+                                @Html.DisplayFor(m => m.UserCode)
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-12 col-md-12 col-sm-12">
+            <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.CUserName)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            @Html.HiddenFor(m => m.CUserName)
+                            @Html.DisplayFor(m => m.CUserName)
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-12 col-md-12 col-sm-12">
+            <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.Designation)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            @Html.HiddenFor(m => m.Designation)
+                            @Html.DisplayFor(m => m.Designation)
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("CrUsers", "CarUsers")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-trash-o" aria-hidden="true"></i>
+            Delete
+        </button>
+
+    </div>
+}
+

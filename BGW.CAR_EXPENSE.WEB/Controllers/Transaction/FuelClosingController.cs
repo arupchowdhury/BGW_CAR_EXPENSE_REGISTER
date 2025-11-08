@@ -1,0 +1,134 @@
+﻿using BGW.CAR_EXPENSE.WEB.Securities;
+using BGW.CAREXPENSE.DATA.MasterData;
+using BGW.CAREXPENSE.DATA.Transaction;
+using BGW.CAREXPENSE.MANAGER.Transaction.ImplementedClass;
+using BGW.CAREXPENSE.MANAGER.Transaction.Interface;
+using BGW.CAREXPENSE.MODEL.Transaction;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.Mvc;
+
+namespace BGW.CAR_EXPENSE.WEB.Controllers.Transaction
+{
+    [Authorizationbgw]
+    public class FuelClosingController : Controller
+    {
+        private readonly IFuelClosingEntryManager _ifuelconsuption;
+        private readonly CarInformationData _cardata;
+        private readonly FuelClosingData _fuelconsumptiondata;
+        public FuelClosingController()
+        {
+            this._ifuelconsuption = new FuelConsumptionManager();
+            this._cardata = new CarInformationData();
+            this._fuelconsumptiondata = new FuelClosingData();
+        }
+        [Authencationbgw]
+        public ActionResult FuelClosingEntry()
+        {            
+            return View();
+        }
+        [Authencationbgw]
+        public ActionResult FCEInsert() 
+        {
+            ViewBag.RefCar = _cardata.cboCars();
+            return View();
+        }
+        [Authencationbgw]
+        public ActionResult FCEUpdate(Int64 id) 
+        {
+            ViewBag.RefCar = _cardata.cboCars();
+            object model = _fuelconsumptiondata.FuelConsumptionObject(id);
+            return View(model);
+        }
+        [Authencationbgw]
+        public ActionResult FCEDel(Int64 id) 
+        {
+            object model = _fuelconsumptiondata.FuelConsumptionObject(id);
+            return View(model);
+        }
+        [HttpPost]
+        [Authencationbgw]
+        public JsonResult FCEInsert(FuelClosingEntry model) 
+        {
+            try
+            {
+                if (model.FtransId != null)
+                {
+                    throw new Exception("Transatin code is generated autometically.");
+                }
+                model.AddedBy = 1;
+                model.AddedDate = DateTime.Now;
+                if (ModelState.IsValid)
+                {
+                    _ifuelconsuption.InsertFuelClosingEntry(model);
+                    return Json(0);
+                }
+                else
+                {
+                    throw new Exception("Model state is not valid");
+                }
+            }
+            catch (Exception ex)
+            {
+                return Json(ex.Message);
+                throw ex;
+            }
+        }
+        [HttpPost]
+        [Authencationbgw]
+        public JsonResult FCEUpdate(FuelClosingEntry model)
+        {
+            try
+            {
+                if (model.FtransId == null)
+                {
+                    throw new Exception("This document is not updatable.");
+                }
+                model.ModifiedBy = 1;
+                model.ModifiedDate = DateTime.Now;
+                if (ModelState.IsValid)
+                {
+                    _ifuelconsuption.UpdateFuelClosingEntry(model);
+                    return Json(0);
+                }
+                else
+                {
+                    throw new Exception("Model state is not valid");
+                }
+            }
+            catch (Exception ex)
+            {
+                return Json(ex.Message);
+                throw ex;
+            }
+        }
+        [HttpPost]
+        [Authencationbgw]
+        public JsonResult FCEDel(FuelClosingEntry model)
+        {
+            try
+            {
+                if (model.FtransId == null)
+                {
+                    throw new Exception("This document is not updatable.");
+                }
+                if (ModelState.IsValid)
+                {
+                    _ifuelconsuption.DeletFuelClosingEntry((Int64)model.FtransId);
+                    return Json(0);
+                }
+                else
+                {
+                    throw new Exception("Model state is not valid");
+                }
+            }
+            catch (Exception ex)
+            {
+                return Json(ex.Message);
+                throw ex;
+            }
+        }
+    }
+}

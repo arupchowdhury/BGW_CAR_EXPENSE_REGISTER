@@ -1,0 +1,104 @@
+﻿@model BGW.CAREXPENSE.MODEL.Transaction.DepriciationModel
+<script src="~/assets/project-container-js/MasterData-js/Depriciation/Depriciation-common.js"></script>
+    <div class="col-md-12 col-sm-12 col-xs-12">
+        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+            <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DepId)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            <div class="input-group">
+                                @Html.TextBoxFor(m => m.DepId, new { @class = "form-control width-100", @readonly = "readonly" })
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.CarCode)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            <div class="input-group">                                
+                                @Html.DropDownListFor(m => m.CarCode, (List<SelectListItem>)ViewBag.cboCarlist, new { @class = "form-control width-100 chosen-select", required = "required" })
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.BaseValue)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            <div class="input-group">
+                                @Html.TextBoxFor(m => m.BaseValue, new { @class = "form-control width-100", @required = "required" })
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>          
+            
+        </div>
+
+
+        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+            <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DeductUnit)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            <div class="input-group">                                
+                                @Html.DropDownListFor(m => m.DeductUnit, (List<SelectListItem>)ViewBag.cboDepUnit, new { @class = "form-control width-100 chosen-select", required = "required" })
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DeductionRate)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            <div class="input-group">
+                                @Html.TextBoxFor(m => m.DeductionRate, new { @class = "form-control width-100", @required = "required" })
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                <div class="form-group">
+                    <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                        <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DeductVal)
+                    </label>
+                    <div class="col-sm-8">
+                        <div class="input-group">
+                            <div class="input-group-icon">
+                                @Html.TextBoxFor(m => m.DeductVal, new { @class = "form-control width-100", @required = "required" })
+                                <span class="input-group-addon">
+                                    <i class="ace-icon fa fa-calculator" id="calculate" style="cursor:pointer" title="Calculate"></i>                                   
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>  

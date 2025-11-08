@@ -1,0 +1,98 @@
+﻿@model BGW.CAREXPENSE.MODEL.Transaction.FuelConsumptionModel
+
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.FtransId)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    <div class="input-group">
+                        @Html.TextBoxFor(m => m.FtransId, new { @class = "form-control width-100", @readonly = "readonly" })
+                    </div>
+                </div>
+            </div>           
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.PostingDate)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    <div class="input-group">
+                        @Html.TextBoxFor(m => m.PostingDate, new { @class = "form-control width-100 date-picker dateBD", @required = "required" })
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.PeriodCode)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    <div class="input-group">
+                        @Html.TextBoxFor(m => m.PeriodCode, new { @class = "form-control width-100", @required = "required" })
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.RefCarCode)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    @Html.DropDownListFor(m => m.RefCarCode, (List<SelectListItem>)ViewBag.RefCar, new { @class = "form-control chosen-select", required = "required" })
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.Quantity)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    @Html.TextBoxFor(m => m.Quantity, new { @class = "form-control width-100", required = "required" })
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.Remarks)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    @Html.TextBoxFor(m => m.Remarks, new { @class = "form-control width-100" })
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+

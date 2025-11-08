@@ -1,0 +1,131 @@
+﻿
+@{
+    ViewBag.Title = "DeleteDepriciation";
+}
+@model BGW.CAREXPENSE.MODEL.Transaction.DepriciationModel
+<script src="~/assets/project-container-js/MasterData-js/Depriciation/Delete-depriciation.js"></script>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row">
+        <div class="col-md-12 col-sm-12 col-xs-12">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DepId)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.DepId, new { @class = "form-control width-100", @readonly = "readonly" })
+                                    @Html.DisplayFor(m => m.DepId, new { @class = "form-control width-100", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.CarCode)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.CarCode, new { @class = "form-control width-100 chosen-select", required = "required" })
+                                    @Html.DisplayFor(m => m.CarCode, new { @class = "form-control width-100 chosen-select", required = "required" })
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.BaseValue)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.BaseValue, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.BaseValue, new { @class = "form-control width-100", @required = "required" })
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DeductUnit)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.DeductUnit, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.DeductUnit, new { @class = "form-control width-100", @required = "required" })
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DeductionRate)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.DeductionRate, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.DeductionRate, new { @class = "form-control width-100", @required = "required" })
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DeductVal)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group-icon">
+                                    @Html.HiddenFor(m => m.DeductVal, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.DeductVal, new { @class = "form-control width-100", @required = "required" })
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("DepriciationList", "Depriciation")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-trash-o" aria-hidden="true"></i>
+            Delete
+        </button>
+
+    </div>
+}
+
+

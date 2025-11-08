@@ -1,0 +1,324 @@
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x64\msvcr120.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x86\msvcr120.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAR_EXPENSE.WEB.dll.config
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAR_EXPENSE.WEB.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAR_EXPENSE.WEB.pdb
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csc.exe
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csc.exe.config
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csc.rsp
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csi.exe
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csi.exe.config
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csi.rsp
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.Managed.Core.targets
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.AppContext.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Collections.Immutable.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Console.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Globalization.Calendars.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.Compression.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.FileSystem.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Net.Http.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Net.Sockets.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Reflection.Metadata.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.ValueTuple.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.XmlDocument.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.XPath.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\vbc.exe
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\vbc.exe.config
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\vbc.rsp
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\VBCSCompiler.exe
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\VBCSCompiler.exe.config
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Antlr3.Runtime.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.DATA.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MANAGER.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MODEL.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.DAL.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.Common.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.DataVisualization.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.Design.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.WebDesign.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.WebForms.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.SqlServer.Types.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.Web.Infrastructure.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Newtonsoft.Json.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Helpers.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Mvc.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Optimization.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Razor.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Deployment.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Razor.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\WebGrease.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\EnvDTE.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.WinForms.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\stdole.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.MSXML.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.DAL.pdb
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.DATA.pdb
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MANAGER.pdb
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MODEL.pdb
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Helpers.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Mvc.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Optimization.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Razor.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Deployment.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Razor.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Newtonsoft.Json.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Antlr3.Runtime.pdb
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.csproj.AssemblyReference.cache
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.csproj.CoreCompileInputs.cache
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.csproj.CopyComplete
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.dll
+D:\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.pdb
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x64\msvcr120.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x86\msvcr120.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAR_EXPENSE.WEB.dll.config
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAR_EXPENSE.WEB.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAR_EXPENSE.WEB.pdb
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csc.exe
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csc.exe.config
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csc.rsp
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csi.exe
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csi.exe.config
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\csi.rsp
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.Managed.Core.targets
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.AppContext.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Collections.Immutable.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Console.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Globalization.Calendars.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.Compression.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.FileSystem.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Net.Http.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Net.Sockets.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Reflection.Metadata.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.ValueTuple.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.XmlDocument.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.XPath.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\vbc.exe
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\vbc.exe.config
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\vbc.rsp
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\VBCSCompiler.exe
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\roslyn\VBCSCompiler.exe.config
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Antlr3.Runtime.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.DATA.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MANAGER.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MODEL.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.DAL.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.Common.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.DataVisualization.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.Design.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.WebDesign.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.WebForms.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.SqlServer.Types.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.Web.Infrastructure.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Newtonsoft.Json.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Helpers.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Mvc.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Optimization.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Razor.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Deployment.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Razor.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\WebGrease.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\EnvDTE.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.ReportViewer.WinForms.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\stdole.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.DAL.pdb
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.DATA.pdb
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MANAGER.pdb
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\BGW.CAREXPENSE.MODEL.pdb
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Helpers.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Mvc.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Optimization.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.Razor.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Deployment.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\System.Web.WebPages.Razor.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Newtonsoft.Json.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Antlr3.Runtime.pdb
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\EnvDTE.xml
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.csproj.AssemblyReference.cache
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.csproj.CoreCompileInputs.cache
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.csproj.CopyComplete
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.dll
+C:\The Bengal Glass Works Ltd\BGW PROJECT\CARE EXPENSE\BGW.CAR_EXPENSE.WEB\BGW.CAR_EXPENSE.WEB\obj\Debug\BGW.CAR_EXPENSE.WEB.pdb

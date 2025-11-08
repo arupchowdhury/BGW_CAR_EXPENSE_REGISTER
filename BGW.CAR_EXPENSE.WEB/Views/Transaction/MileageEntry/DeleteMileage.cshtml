@@ -1,0 +1,127 @@
+﻿@model BGW.CAREXPENSE.MODEL.Transaction.MileageEntryModel
+@{
+    ViewBag.Title = "DeleteMileage";
+}
+    <script src="~/assets/project-container-js/Trans-js/Mileage-entry-js/Delete-mileage.js"></script>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+
+<div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.MTransId)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            @Html.HiddenFor(m => m.MTransId)
+                            @Html.DisplayFor(m => m.MTransId)
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.PostingDate)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            @Html.HiddenFor(m => m.PostingDate)
+                            @Html.DisplayFor(m => m.PostingDate)
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.Period)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            @Html.HiddenFor(m => m.Period)
+                            @Html.DisplayFor(m => m.Period)
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.RefCarCode)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        @Html.HiddenFor(m => m.RefCarCode)
+                        @Html.DisplayFor(m => m.RefCarCode)
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.Mileage)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        @Html.HiddenFor(m => m.Mileage)
+                        @Html.DisplayFor(m => m.Mileage)
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>@Html.LabelFor(m => m.Remarks)
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        @Html.HiddenFor(m => m.Remarks)
+                        @Html.DisplayFor(m => m.Remarks)
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("MileageList", "MileageEntry")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-trash-o" aria-hidden="true"></i>
+            Delete
+        </button>
+
+    </div>
+
+}
+

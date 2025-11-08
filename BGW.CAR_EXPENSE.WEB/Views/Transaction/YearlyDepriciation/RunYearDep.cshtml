@@ -1,0 +1,80 @@
+﻿
+@{
+    ViewBag.Title = "RunYearDep";
+}
+<script src="~/assets/project-container-js/Trans-js/Yearly-depriciation-js/Run-yearly-depriciation.js"></script>
+
+<div class="col-md-12 col-sm-12 col-xs-12">
+    <div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Posting Date
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            <input type="text" class="form-control date-picker dateBD" id="PostingDate" name="PostingDate" />
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                    <span class="span">&nbsp;</span>Period
+                </label>
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            <input type="text" class="form-control widht-100" id="Period" name="Period" required readonly />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-2 col-md-2 col-sm-12 col-xs-12">
+        <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+            <div class="form-group">
+                <div class="col-sm-8">
+                    <div class="input-group">
+                        <div class="input-group">
+                            <button type="button" class="btn btn-primary" id="process" style="padding: 2px 5px 2px 5px">
+                                <i class="ace-icon fa fa-circle-o" aria-hidden="true"></i>Process
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<div class="col-md-12 col-sm-12 col-xs-12" style="margin-top:2%">
+    <div class="col-md-12 col-sm-12 col-xs-12">
+        <table id="JQGrid_1"></table>
+        <div id="pagger_1"></div>
+    </div>
+</div>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row buttonPanel">
+        @*<button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("ExHeads", "ExpenseHead")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>*@
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+    </div>
+}
+
+

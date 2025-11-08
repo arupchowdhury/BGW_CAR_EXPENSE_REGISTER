@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C8442224-8ABE-4030-BD2C-ABB8F0582D19}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BGW.CAREXPENSE.DATA</RootNamespace>
+    <AssemblyName>BGW.CAREXPENSE.DATA</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Configurations\DepUnitsData.cs" />
+    <Compile Include="Configurations\DesignationData.cs" />
+    <Compile Include="Configurations\DivisionData.cs" />
+    <Compile Include="Configurations\EntryTypeData.cs" />
+    <Compile Include="Configurations\EnxpenseHeadData.cs" />
+    <Compile Include="Configurations\ExpenseCategoryData.cs" />
+    <Compile Include="Configurations\JournalTypeData.cs" />
+    <Compile Include="Configurations\MenuConfigData.cs" />
+    <Compile Include="Configurations\PeriodSettingsData.cs" />
+    <Compile Include="Configurations\QueryConfigData.cs" />
+    <Compile Include="Configurations\ReportParmTypeData.cs" />
+    <Compile Include="MasterData\CarInformationData.cs" />
+    <Compile Include="MasterData\CarUsersData.cs" />
+    <Compile Include="MasterData\DepriciationData.cs" />
+    <Compile Include="MasterData\QueryMasterData.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\QueryReportList.cs" />
+    <Compile Include="Reports\ReportData.cs" />
+    <Compile Include="Securities\LogInData.cs" />
+    <Compile Include="Securities\PermissionData.cs" />
+    <Compile Include="Securities\QuerySecurities.cs" />
+    <Compile Include="Securities\RollsData.cs" />
+    <Compile Include="Securities\tblSignetureData.cs" />
+    <Compile Include="Securities\UsersData.cs" />
+    <Compile Include="Transaction\ExpenseData.cs" />
+    <Compile Include="Transaction\FuelClosingData.cs" />
+    <Compile Include="Transaction\FuelConsumptionData.cs" />
+    <Compile Include="Transaction\MileageEntryData.cs" />
+    <Compile Include="Transaction\QueryTransData.cs" />
+    <Compile Include="Transaction\YearlyDepriciationData.cs" />
+    <Compile Include="Transaction\YearlyExpenseData.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BGW.DAL\BGW.DAL.csproj">
+      <Project>{eb04c232-cc37-4bdf-8bc4-f1e5e1d97620}</Project>
+      <Name>BGW.DAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BGW.MODEL\BGW.CAREXPENSE.MODEL.csproj">
+      <Project>{ffbefe68-c1e0-4cd2-a3ef-21117798c2ca}</Project>
+      <Name>BGW.CAREXPENSE.MODEL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

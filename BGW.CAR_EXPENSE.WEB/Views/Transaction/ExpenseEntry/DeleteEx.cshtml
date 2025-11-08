@@ -1,0 +1,172 @@
+﻿@model BGW.CAREXPENSE.MODEL.ViewModel.Transaction.ExpenseEntryViewModel
+@{
+    ViewBag.Title = "DeleteEx";
+}
+<script src="~/assets/project-container-js/Trans-js/Expense-trans-js/Delete-expense.js"></script>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row">
+        <div class="col-md-12 col-sm-12 col-xs-12">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ExpenseModel.TransId)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ExpenseModel.TransId)
+                                    @Html.DisplayFor(m => m.ExpenseModel.TransId)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ExpenseModel.PostingDate)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ExpenseModel.PostingDate)
+                                    @Html.DisplayFor(m => m.ExpenseModel.PostingDate)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ExpenseModel.JournalRef)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ExpenseModel.JournalRef)
+                                    @Html.DisplayFor(m => m.ExpenseModel.JournalRef)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ExpenseModel.JournalType)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ExpenseModel.JournalType)
+                                    @Html.DisplayFor(m => m.ExpenseModel.JournalType)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ExpenseModel.Period)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ExpenseModel.Period)
+                                    @Html.DisplayFor(m => m.ExpenseModel.Period)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ExpenseModel.Remarks)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ExpenseModel.Remarks)
+                                    @Html.DisplayFor(m => m.ExpenseModel.Remarks)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ExpenseModel.TotalExpense)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ExpenseModel.TotalExpense)
+                                    @Html.DisplayFor(m => m.ExpenseModel.TotalExpense)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="col-md-12 col-sm-12 col-xs-12">
+            <div class="col-md-12 col-sm-12 col-xs-12">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>RowId</th>
+                            <th>CarName</th>
+                            <th>ExpenseName</th>
+                            <th>Amount</th>
+                            <th>RowRemark</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @{ 
+                            foreach(var exp1 in Model.Expense1ViwModels)
+                            {
+                                                <tr>
+                                                    <td>@exp1.RowId</td>
+                                                    <td>@exp1.CarName</td>
+                                                    <td>@exp1.ExpenseName</td>
+                                                    <td>@exp1.Amount</td>
+                                                    <td>@exp1.RowRemark</td>
+                                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+                <div id="pagger_1"></div>
+            </div>
+        </div>        
+    </div>
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("ExpenseList", "ExpenseEntry")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Delete
+        </button>
+
+    </div>
+}

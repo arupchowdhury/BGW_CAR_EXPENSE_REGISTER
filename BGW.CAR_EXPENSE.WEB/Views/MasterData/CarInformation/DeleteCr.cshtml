@@ -1,0 +1,247 @@
+﻿@model BGW.CAREXPENSE.MODEL.MasterData.CarsInformationModel
+<script src="~/assets/project-container-js/MasterData-js/Car-information/Delete-car.js"></script>
+
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row">
+        <div class="col-md-12 col-sm-12 col-xs-12">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.CarCode)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.CarCode, new { @class = "form-control width-100", @readonly = "readonly" })
+                                    @Html.DisplayFor(m => m.CarCode)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.DisplayCode)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.DisplayCode, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.DisplayCode)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.CarName)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.CarName, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.CarName)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ModelNo)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ModelNo, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.ModelNo)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.RegNo)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.RegNo, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.RegNo)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.EngineNo)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.EngineNo, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.EngineNo)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ChessiesNo)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.ChessiesNo, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.ChessiesNo)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.YearOfMenufecture)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.YearOfMenufecture, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.YearOfMenufecture)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.RegYear)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.RegYear, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.RegYear)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-12 col-sm-12 col-xs-12" style="margin-top:5%">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.PurchaseDate)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.PurchaseDate, new { @class = "form-control width-100 date-picker dateBD", @required = "required" })
+                                    @Html.DisplayFor(m => m.PurchaseDate, new { @class = "form-control width-100 date-picker dateBD", @required = "required" })
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.PurchasePrice)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.PurchasePrice, new { @class = "form-control width-100", @required = "required" })
+                                    @Html.DisplayFor(m => m.PurchasePrice)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                            <span class="span">&nbsp;</span>@Html.LabelFor(m => m.RefCUserCode)
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.HiddenFor(m => m.RefCUserCode)
+                                    @Html.DisplayFor(m => m.RefCUserCode)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="form-horizontal col-lg-12 col-md-12 col-sm-12">
+                    <div class="form-group">
+                        <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+
+                        </label>
+                        <div class="col-sm-8">
+                            <div class="input-group">
+                                <div class="input-group">
+                                    @Html.CheckBoxFor(m => m.ServiceStatus, new { @readonly = "readonly" }) <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ServiceStatus)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12">
+
+            </div>
+        </div>
+    </div>
+
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("CarList", "CarInformation")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-trash-o" aria-hidden="true"></i>
+            Delete
+        </button>
+
+    </div>
+
+}
+
+

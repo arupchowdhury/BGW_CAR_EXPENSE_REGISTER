@@ -1,0 +1,35 @@
+﻿@model BGW.CAREXPENSE.MODEL.Configurations.ExpenseCategoryModel
+
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.CTId)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">                    
+                    <div class="input-group">
+                        @Html.TextBoxFor(m => m.CTId, new { @class = "form-control width-100", required = "required" })
+                    </div>                    
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.CategoryName)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    @Html.TextBoxFor(m => m.CategoryName, new { @class = "form-control width-100", required = "required" })
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

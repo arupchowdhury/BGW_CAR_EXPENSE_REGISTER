@@ -1,0 +1,31 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "bfcd158d-19b3-45be-81c7-689b71848980": {
+      "ProjectGuid": "bfcd158d-19b3-45be-81c7-689b71848980",
+      "DisplayName": "BGW.CAR_EXPENSE.WEB",
+      "ColorIndex": 0
+    },
+    "eb04c232-cc37-4bdf-8bc4-f1e5e1d97620": {
+      "ProjectGuid": "eb04c232-cc37-4bdf-8bc4-f1e5e1d97620",
+      "DisplayName": "BGW.DAL",
+      "ColorIndex": 1
+    },
+    "c8442224-8abe-4030-bd2c-abb8f0582d19": {
+      "ProjectGuid": "c8442224-8abe-4030-bd2c-abb8f0582d19",
+      "DisplayName": "BGW.CAREXPENSE.DATA",
+      "ColorIndex": 2
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    },
+    "8ad326f6-8632-4b12-917a-9b0de315b5be": {
+      "ProjectGuid": "8ad326f6-8632-4b12-917a-9b0de315b5be",
+      "DisplayName": "BGW.CAREXPENSE.MANAGER",
+      "ColorIndex": 3
+    }
+  },
+  "NextColorIndex": 4
+}

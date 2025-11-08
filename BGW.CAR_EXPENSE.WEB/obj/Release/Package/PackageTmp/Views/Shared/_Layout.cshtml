@@ -1,0 +1,315 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MVE REGISTER</title>
+    <link rel="icon" href="../assets/images/avatars/BGlogo_Trans-1.png" type="image/x-icon">
+    <!-- bootstrap & fontawesome -->
+    <link href="~/assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/assets/font-awesome/4.5.0/css/font-awesome.min.css" rel="stylesheet" />
+    <!-- text fonts -->
+    <link href="~/assets/css/fonts.googleapis.com.css" rel="stylesheet" />
+
+    <!-- page specific plugin styles -->
+    <link href="~/assets/css/jquery-ui.min.css" rel="stylesheet" />
+    <link href="~/assets/css/bootstrap-datepicker3.min.css" rel="stylesheet" />
+    <link href="~/assets/css/ui.jqgrid.min.css" rel="stylesheet" />
+
+    <!-- page specific plugin styles -->
+    <link rel="stylesheet" href="~/assets/css/jquery-ui.custom.min.css" />
+    <link rel="stylesheet" href="~/assets/css/chosen.min.css" />
+    <link rel="stylesheet" href="~/assets/css/bootstrap-datepicker3.min.css" />
+    <link rel="stylesheet" href="~/assets/css/bootstrap-timepicker.min.css" />
+    <link rel="stylesheet" href="~/assets/css/daterangepicker.min.css" />
+    <link rel="stylesheet" href="~/assets/css/bootstrap-datetimepicker.min.css" />
+    <link rel="stylesheet" href="~/assets/css/bootstrap-colorpicker.min.css" />
+
+
+    <!-- ace styles -->
+    <link href="~/assets/css/ace.min.css" rel="stylesheet" />
+    <link href="~/assets/css/ace-skins.min.css" rel="stylesheet" />
+    <link href="~/assets/css/ace-rtl.min.css" rel="stylesheet" />
+    <!--------------------- Jq grid style----------------->
+    <link href="/assets/project-container-css/style-default.css" rel="stylesheet" />
+    <link href="/assets/project-container-css/style-jq-grid.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="~/assets/project-container-css/style-default.css" />
+    <link rel="stylesheet" href="~/assets/project-container-css/style-jq-grid.css" />
+
+
+
+    <!---===================JS=======================================-->
+    <script src="~/assets/js/jquery-2.1.4.min.js"></script>
+    <!-- ace settings handler -->
+    <script src="~/assets/js/ace-extra.min.js"></script>
+
+
+
+    <script type="text/javascript">
+        if ('ontouchstart' in document.documentElement) document.write("<script src='~/assets/js/jquery.mobile.custom.min.js'>" + "<" + "/script>");
+    </script>
+
+
+    <!-- JQ Grid script-->
+    <script src="~/assets/js/bootstrap-datepicker.min.js"></script>
+    <script src="~/assets/js/grid.locale-en.js"></script>
+    <script src="~/assets/js/jquery.jqGrid.min.js"></script>
+    <script src="~/assets/js/jq-5.4.0/jquery.jqGrid.min.js"></script>
+    <script src="~/assets/js/jq-5.4.0/jszip.min.js"></script>
+
+    <script src="~/assets/js/jq-5.4.0/pdfmake.min.js"></script>
+    <script src="~/assets/js/jq-5.4.0/vfs_fonts.js"></script>
+
+    @*<script type="text/javascript" language="javascript" src="//cdn.rawgit.com/bpampuch/pdfmake/0.1.26/build/pdfmake.min.js"></script>
+        <script type="text/javascript" language="javascript" src="//cdn.rawgit.com/bpampuch/pdfmake/0.1.26/build/vfs_fonts.js"></script>*@
+
+    @*<script src="https://cdnjs.cloudflare.com/ajax/libs/jqgrid/5.4.0/js/jquery.jqGrid.min.js"></script>
+        <script type="text/javascript" language="javascript" src="//cdnjs.cloudflare.com/ajax/libs/jszip/2.5.0/jszip.min.js"></script>*@
+    <script src="~/assets/js/bootstrap.min.js"></script>
+
+    <!-- page specific plugin scripts -->
+    <!--[if lte IE 8]>
+        <script src="assets/js/excanvas.min.js"></script>
+    <![endif]-->
+    <script src="~/assets/js/jquery-ui.custom.min.js"></script>
+    <script src="~/assets/js/jquery.ui.touch-punch.min.js"></script>
+    <script src="~/assets/js/chosen.jquery.min.js"></script>
+    <script src="~/assets/js/spinbox.min.js"></script>
+    <script src="~/assets/js/bootstrap-datepicker.min.js"></script>
+    <script src="~/assets/js/bootstrap-timepicker.min.js"></script>
+    <script src="~/assets/js/moment.min.js"></script>
+    <script src="~/assets/js/daterangepicker.min.js"></script>
+    <script src="~/assets/js/bootstrap-datetimepicker.min.js"></script>
+    <script src="~/assets/js/bootstrap-colorpicker.min.js"></script>
+    <script src="~/assets/js/jquery.knob.min.js"></script>
+    <script src="~/assets/js/autosize.min.js"></script>
+    <script src="~/assets/js/jquery.inputlimiter.min.js"></script>
+    <script src="~/assets/js/jquery.maskedinput.min.js"></script>
+    <script src="~/assets/js/bootstrap-tag.min.js"></script>
+    <!--   Bootstrap modal -->
+    <link href="~/assets/bootstrap-modal/modal-css/bootstrap-dialog.css" rel="stylesheet" />
+    <script src="~/assets/bootstrap-modal/modal-js/bootstrap-dialog.js"></script>
+
+    <!--Template Script-->
+    <script src="~/assets/js/ace-elements.min.js"></script>
+    <script src="~/assets/js/ace.min.js"></script>
+    <!--Project script-->
+    @*<script src="~/ProjectScript/Commonfile/commonfunction.js"></script>*@
+    <script src="~/assets/project-container-js/common-js/utilities.js"></script>
+    <script src="~/assets/project-container-js/common-js/controller.js"></script>
+    <script src="~/assets/bootbox-js/bootbox.min.js"></script>
+
+    <script src="~/assets/jquer-mask-js/jquery.mask.js"></script>
+    <script src="~/assets/project-container-js/common-js/InputMasking.js"></script>
+</head>
+<body class="no-skin">
+
+    <div id="navbar" class="navbar navbar-default ace-save-state">
+        <div class="navbar-container ace-save-state" id="navbar-container" style="position: fixed; top: 0; width: 100%; background-color: rgb(67, 142, 185); z-index: 900; ">
+            <button type="button" class="navbar-toggle menu-toggler pull-left" id="menu-toggler" data-target="#sidebar">
+                <span class="sr-only">Toggle sidebar</span>
+
+                <span class="icon-bar"></span>
+
+                <span class="icon-bar"></span>
+
+                <span class="icon-bar"></span>
+            </button>
+
+            <div class="navbar-header pull-left">
+                <a href="#" class="navbar-brand">
+                    <small>
+                        <i class="">
+                            <img src="~/assets/images/avatars/BGlogo_Trans.png" width="25" height="25" />
+                        </i>
+                        Motor Vehicle Expense Register
+                    </small>
+                </a>
+            </div>
+
+            <div class="navbar-buttons navbar-header pull-right" role="navigation">
+                <ul class="nav ace-nav">
+
+                    <li class="green dropdown-modal">
+                        <a data-toggle="dropdown" class="dropdown-toggle" href="#">
+                            <i class="ace-icon fa fa-envelope icon-animated-vertical"></i>
+                            <span class="badge badge-success">5</span>
+                        </a>
+                    </li>
+
+                    <li class="light-blue dropdown-modal">
+                        <a data-toggle="dropdown" href="#" class="dropdown-toggle">
+                            <img class="nav-user-photo" src="~/assets/images/avatars/user.png" alt="Jason's Photo" />
+                            <span class="user-info">
+                                <small>Welcome,</small>
+                                Jason
+                            </span>
+
+                            <i class="ace-icon fa fa-caret-down"></i>
+                        </a>
+
+                        <ul class="user-menu dropdown-menu-right dropdown-menu dropdown-yellow dropdown-caret dropdown-close">
+                            <li>
+                                <a href="#">
+                                    <i class="ace-icon fa fa-cog"></i>
+                                    Settings
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="profile.html">
+                                    <i class="ace-icon fa fa-user"></i>
+                                    Profile
+                                </a>
+                            </li>
+
+                            <li class="divider"></li>
+
+                            <li>
+                                <a href="@Url.Action("SignOut", "LogIn")">
+                                    <i class="ace-icon fa fa-power-off"></i>
+                                    Logout
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div><!-- /.navbar-container -->
+    </div>
+
+    <div class="main-container ace-save-state" id="main-container">
+        <script type="text/javascript">
+            try { ace.settings.loadState('main-container') } catch (e) { }
+        </script>
+
+        <div id="sidebar" class="sidebar  responsive ace-save-state">
+            <script type="text/javascript">
+                try { ace.settings.loadState('sidebar') } catch (e) { }
+            </script>
+            <div id="leftmenu">
+
+            </div>
+            <!-- /.nav-list -->
+
+            <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse">
+                <i id="sidebar-toggle-icon" class="ace-icon fa fa-angle-double-left ace-save-state" data-icon1="ace-icon fa fa-angle-double-left" data-icon2="ace-icon fa fa-angle-double-right"></i>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="main-content-inner">
+                <div class="breadcrumbs ace-save-state" id="breadcrumbs">
+                    <ul class="breadcrumb">
+                        <li id="caption">
+                            <i class="ace-icon fa fa-home home-icon" style="cursor:pointer" title="Dash Board" id="home" onclick="location.href='@Url.Action("DashBoard", "DashBoard")'"></i>
+                        </li>
+                    </ul><!-- /.breadcrumb -->
+                   
+                    <ul class="breadcrumb">
+                        <li>
+                            <i class="ace-icon fa fa-file" id="addnew" style="cursor:pointer" title="Add new"></i>
+                        </li>
+                        <li>
+                            <i class="ace-icon fa fa-binoculars" id="search" style="cursor:pointer" title="Search"></i>
+                        </li>
+                        <li>
+                            <i class="ace-icon fa fa-print" id="print" style="cursor:pointer" title="View"></i>
+                        </li>
+                        <li>
+                            <i class="ace-icon fa fa-file-excel-o" id="excel" style="cursor:pointer" title="Excel"></i>
+                        </li>
+                        <li>
+                            <i class="ace-icon fa fa-file-word-o" id="word" style="cursor:pointer" title="Word"></i>
+                        </li>
+                        <li>
+                            <i class="ace-icon fa fa-file-pdf-o" id="pdf" style="cursor:pointer" title="PDF"></i>
+                        </li>
+                        <li>
+                            <i class="ace-icon fa fa-file-image-o" id="image" style="cursor:pointer" title="Image"></i>
+                        </li>
+                    </ul>
+                   
+                    
+                    <div class="nav-search" id="nav-search">
+                        <form class="form-search">
+                            <span class="input-icon">
+                                <input type="text" placeholder="Search ..." class="nav-search-input" id="nav-search-input" autocomplete="off" />
+                                <i class="ace-icon fa fa-search nav-search-icon"></i>
+                            </span>
+                        </form>
+                    </div><!-- /.nav-search#e4e6e9 -->
+                </div>
+
+                <div class="page-content alert-cont" style="border:solid thin #e4e6e9;">
+                    <!-- /.ace-settings-container -->
+                    <!-- /.page-header -->
+
+                    <div class="row" id="contenbody">
+                        <div class="col-xs-12">
+                            <!-- PAGE CONTENT BEGINS -->
+                            @*<partial name="_CookieConsentPartial" />*@
+
+                            @RenderBody()
+
+                            <!-- PAGE CONTENT ENDS -->
+                        </div><!-- /.col -->
+                    </div><!-- /.row -->
+                </div><!-- /.page-content -->
+            </div>
+        </div><!-- /.main-content -->
+        @*<div class="footer">
+                <div class="footer-inner">
+                    <div class="footer-content">
+                        <span class="bigger-120">
+                            <span class="blue bolder">Arup</span>
+                            Application &copy; 2013-2014
+                        </span>
+
+                        &nbsp; &nbsp;
+                        <span class="action-buttons">
+                            <a href="#">
+                                <i class="ace-icon fa fa-twitter-square light-blue bigger-150"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="ace-icon fa fa-facebook-square text-primary bigger-150"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="ace-icon fa fa-rss-square orange bigger-150"></i>
+                            </a>
+                        </span>
+                    </div>
+                </div>
+            </div>*@
+
+        <a href="#" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-inverse">
+            <i class="ace-icon fa fa-angle-double-up icon-only bigger-110"></i>
+        </a>
+    </div><!-- /.main-container -->
+   
+    <script src="~/assets/project-container-js/common-js/jqgrid-footer.js"></script> 
+
+</body>
+</html>
+<script>
+    var obj = new CT_ManinController();
+    $(function () {
+        obj.fnGetDataFromController({
+            url: rootPath + '/DashBoard/LeftMenu',
+            values: {},
+            afterLoadFun: function (data) {
+                $('#leftmenu').append(data);
+            },
+        });
+        $('#main-container').css('height', $(window).innerHeight()-110);
+        $('#contenbody').css('height', $('#main-container').innerHeight()-45);
+        $('#main-container').css('width', $(window).innerWidth() - 5);
+
+        //$('#home').click(function () {
+
+        //});
+    });
+</script>

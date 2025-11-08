@@ -1,0 +1,97 @@
+﻿@model BGW.CAREXPENSE.MODEL.Securities.UsersModel
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.UserCode)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    <div class="input-group">
+                        @Html.TextBoxFor(m => m.UserCode, new { @class = "form-control width-100", @readonly = "readonly" })
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.FullName)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    <div class="input-group">
+                        @Html.TextBoxFor(m => m.FullName, new { @class = "form-control width-100", @required = "required" })
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.UserName)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    <div class="input-group">
+                        @Html.TextBoxFor(m => m.UserName, new { @class = "form-control width-100", @required = "required" })
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.Password)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    @Html.TextBoxFor(m => m.Password, new { @class = "form-control width-100", required = "required" })
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.ConfirmPassword)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    @Html.TextBoxFor(m => m.ConfirmPassword, new { @class = "form-control width-100" })
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="col-lg-12 col-md-12 col-sm-12">
+    <div class="form-horizontal col-lg-6 col-md-6 col-sm-6">
+        <div class="form-group">
+            <label for="inputWarning" class="col-sm-4 control-label no-padding-right">
+                <span class="span">&nbsp;</span>@Html.LabelFor(m => m.RefRollId)
+            </label>
+            <div class="col-sm-8">
+                <div class="input-group">
+                    @Html.DropDownListFor(m => m.RefRollId, (List<SelectListItem>)ViewBag.cboRolls, new { @class = "form-control chosen-select", required = "required" })
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

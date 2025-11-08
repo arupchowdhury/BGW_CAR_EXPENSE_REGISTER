@@ -1,0 +1,24 @@
+﻿
+@{
+    ViewBag.Title = "InsertYearlyEx";
+}
+<script src="~/assets/project-container-js/Trans-js/Yearly-expense-trans/Insert-yearly-expense.js"></script>
+@using (Html.BeginForm(null, null, FormMethod.Post, new { id = "myForm" }))
+{
+    <div class="row">
+        @Html.Partial("~/Views/Transaction/PartialView/_YearlyExpenseTrans.cshtml")
+    </div>
+    <div class="row buttonPanel">
+        <button type="button" class="btn btn-primary" id="back" onclick="location.href='@Url.Action("YearlyExList", "YearlyExpense")'">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            Back To List
+        </button>
+        <button class="btn btn-primary btn-next" type="submit" id="save">
+            <i class="ace-icon fa fa-floppy-o" aria-hidden="true"></i>
+            Save
+        </button>
+
+    </div>
+}
+
+
